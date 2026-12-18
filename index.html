@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Clássica | Corte, Barba e Estilo</title>
+  <meta name="description" content="Barbearia com cortes, barba e tratamentos. Agende seu horário online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111111;
+      --bg-2: #1a1a1a;
+      --card: #202020;
+      --gold: #c9a14a;
+      --gold-2: #e3c273;
+      --text: #f2f2f2;
+      --muted: #a8a8a8;
+      --radius: 14px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    h1, h2, h3 { font-family: 'Oswald', sans-serif; text-transform: uppercase; letter-spacing: 1px; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+    section { padding: 90px 0; }
+
+    /* Header */
+    header {
+      position: fixed; top: 0; left: 0; width: 100%; z-index: 100;
+      background: rgba(17,17,17,.92); backdrop-filter: blur(8px);
+      border-bottom: 1px solid #2a2a2a;
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 70px; }
+    .logo { font-family: 'Oswald', sans-serif; font-size: 1.5rem; letter-spacing: 2px; color: var(--gold); }
+    .logo span { color: var(--text); }
+    nav ul { display: flex; gap: 28px; list-style: none; }
+    nav a { font-size: .9rem; font-weight: 500; color: var(--muted); transition: color .2s; }
+    nav a:hover {
